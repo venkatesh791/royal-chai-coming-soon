@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royal Chai | Coming Soon</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <style>
+        :root {
+            --gold: #c9a24d;
+            --dark-brown: #2b1b14;
+            --cream: #f5efe6;
+            --soft-brown: #5a3b2e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(rgba(43, 27, 20, 0.85), rgba(43, 27, 20, 0.85)),
+                url("https://images.unsplash.com/1604908177522-432b98a3d33a?auto=format&fit=crop&w=1600&q=80") no-repeat center/cover;
+            font-family: "Poppins", sans-serif;
+            color: var(--cream);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: rgba(43, 27, 20, 0.9);
+            border: 2px solid var(--gold);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .logo {
+            max-width: 140px;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-family: "Playfair Display", serif;
+            font-size: 2.4rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            font-style: italic;
+            font-size: 1.1rem;
+            color: #e7d8b5;
+            margin-bottom: 1.5rem;
+        }
+
+        .description {
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #f0e6d2;
+        }
+
+        .launching {
+            font-family: "Playfair Display", serif;
+            color: var(--gold);
+            letter-spacing: 2px;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.6;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .time-box {
+            background: var(--dark-brown);
+            border: 1px solid var(--gold);
+            border-radius: 12px;
+            padding: 1rem 1.5rem;
+            min-width: 90px;
+            transition: transform 0.3s ease;
+        }
+
+        .time-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .time-box span {
+            display: block;
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--gold);
+        }
+
+        .time-box small {
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #e8dbc0;
+        }
+
+        .signup {
+            margin-bottom: 2rem;
+        }
+
+        .signup input {
+            padding: 0.75rem 1rem;
+            border-radius: 8px 0 0 8px;
+            border: none;
+            outline: none;
+            width: 60%;
+            max-width: 300px;
+            font-size: 0.9rem;
+        }
+
+        .signup button {
+            padding: 0.8rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            border: none;
+            background: var(--gold);
+            color: var(--dark-brown);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .signup button:hover {
+            background: #e0b85c;
+            transform: translateY(-1px);
+        }
+
+        .socials {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .socials a {
+            color: var(--gold);
+            font-size: 1.5rem;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        .socials a:hover {
+            color: #e0b85c;
+            transform: scale(1.15);
+        }
+
+        footer {
+            margin-top: 1.5rem;
+            font-size: 0.75rem;
+            color: #d8c9a8;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .description {
+                font-size: 0.9rem;
+            }
+
+            .signup input {
+                width: 100%;
+                border-radius: 8px;
+                margin-bottom: 0.5rem;
+            }
+
+            .signup button {
+                width: 100%;
+                border-radius: 8px;
+            }
+
+            .countdown {
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxATERURDxEWFg8VFRcWERYWExUZGRYYFhcXFxsTGRkkHzQsGCYmIhoVITEtMSkrLi4uFyAzODMtNygtLisBCgoKDg0OGxAQGy8lICU1LS8vLS0vMi01LzctLS0tLS0tLS8tLS0tLS0tLS0tLS0tLS8vLS0tLS0tLS0tLS0tLf/AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAgMBAQEAAAAAAAAAAAAABQYDBAcCAQj/xABFEAACAgIBAgQDBgEHBw0AAAABAgADBBESBSEGEzFBIlFhFDJCcYGRIwckM1JykqFDYoKTorHRFRYlNFRzdKOzwcPE8P/EABgBAQEBAQEAAAAAAAAAAAAAAAABAgME/8QAIBEBAQACAgICAwAAAAAAAAAAAAECERIhE0ExUQNh8P/aAAwDAQACEQMRAD8A7hERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBESN671dMWrzbPQsEX1A5NviCdHQJGt6PrAkokH4W8S15qMUXi6hS675cefLS70NnS7+XcdzJySXa2a6pERKhERAREQEREBERAREQEREBERAREQEREBERAREQBMgrPFFXLVVdtqbH8RFBrINZsDVsTq0dgvw7+IgTb8StYMS41cvMFbFeL1oR29QzjivbfcyI8MdNqY2MUU1fCMUAL5fk8QVdAPh2SX7j2C/PvLe2pJrdfM/wAUuQPs6BPg3Y2Qrr5b2IfLrCj7zB+IdSQRyHuRI7qHiNhXYualdifgCeZUy6rXfPeyhYmzWvwj12Z7y0qxstnvJSsX/aEY1pxdTWEs35YLaq+Bi7gDZXZHrN/x3g1WY7WvYqKlbksV59u2jx/Hok9vfcz23NbiI6P11UqNWDXSpVgvM22W1sFtAKI33m2rWFO5G9+mxuU6d4mtFgXJNZq2UZ0V1auwuxUWqe1a8OGyW3yZRr4hvx4NwE8y23kC4ssDIahWyWdidoCQNK6jYJ3y37zV64K8nKZKDzsc01PxrRggou52XfxF4WcGKowXkynj79om5C6t0mqfFKHRbGyFUhPvVDal3KadQSU465EnsAQZN496Ooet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" alt="Royal Chai Logo" class="logo" />
+
+        <h1>Royal Chai</h1>
+        <p class="tagline">Brew the Royal Tradition</p>
+
+        <p class="description">
+            Experience the rich heritage of royal Indian households in every cup.
+            Our premium instant chai tea premix blends handpicked spices and fine tea
+            leaves to deliver a warm, elegant, and truly regal tea experience.
+        </p>
+
+        <h2 class="launching">Launching Soon</h2>
+
+        <div class="countdown" id="countdown">
+            <div class="time-box">
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+        </div>
+
+        <div class="signup">
+            <input type="email" id="email" placeholder="Enter your email for early access" />
+            <button onclick="subscribe()">Notify Me</button>
+        </div>
+
+        <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+        </div>
+
+        <footer>
+            © 2026 Royal Chai. Crafted with tradition and elegance.
+        </footer>
+    </div>
+
+    <script>
+        const launchDate = new Date("March 1, 2026 00:00:00").getTime();
+
+        const timer = setInterval(() => {
+            const now = new Date().getTime();
+            const distance = launchDate - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+
+            if (distance < 0) {
+                clearInterval(timer);
+                document.getElementById("countdown").innerHTML = "<h2>We Are Live!</h2>";
+            }
+        }, 1000);
+
+        function subscribe() {
+            const email = document.getElementById("email").value;
+            if (!email || !email.includes("@")) {
+                alert("Please enter a valid email address.");
+                return;
+            }
+            alert("Thank you for joining the Royal Chai launch list!");
+            document.getElementById("email").value = "";
+        }
+    </script>
+</body>
+
+</html>
